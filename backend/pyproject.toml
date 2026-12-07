@@ -1,0 +1,9 @@
+[project]
+name = "dictionnaire-traducteur-backend"
+version = "0.1.0"
+description = "FastAPI backend for Dictionnaire & Traducteur"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["../tests"]
